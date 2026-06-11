@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hide_unhide_code",
+  "source_file": "Report Scheduler/Macros/rn_hide_code.sas",
+  "source_blob_sha": "a9af5ae6b8e6e69c334d1a3734b4d6a775923d35",
+  "source_commit": "30351db78bf890e1565dfc6f096be68e118e8907",
+  "tier": "real_data",
+  "notes": "Caller exercising rn_hide_code and rn_unhide_code macros inline; tests that GETOPTION saves and restores mprint/mlogic/symbolgen across the option-suppression pattern"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_lockds_unlockds",
+  "source_file": "Report Scheduler/Macros/rn_lockds.sas",
+  "source_blob_sha": "0f32aca63f7c69047330b33752de02a855286c90",
+  "source_commit": "30351db78bf890e1565dfc6f096be68e118e8907",
+  "tier": "real_data",
+  "notes": "Caller exercising RN_LockDS and RN_UnLockDS macros with mock schedule data in WORK; tests lock attempt, DATA step update under lock, and unlock pattern"
+}

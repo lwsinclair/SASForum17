@@ -1,0 +1,25 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.RN_Report_Schedule
+
+
+NOTE: Wrote work.RN_Report_Schedule (3 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.RN_Report_Schedule
+
+NOTE: PROC PRINT completed: 3 observations printed, 6 variables
+NOTE: DATA _null_
+
+NOTE: Report_ID=1 Name=Termination Report Depends_on= Layer=1
+NOTE: Report_ID=2 Name=Emulation Report Depends_on=1 Layer=2
+NOTE: Report_ID=3 Name=Claims Report Depends_on=1|2 Layer=1
+
+NOTE: Read 3 rows from work.RN_Report_Schedule.
+NOTE: Wrote _null_ (3 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,7 @@
+                                     Report Schedule after lock/update/unlock cycle                                     
+
+REPORT_ID      REPORT_NAME  REPORT_STATUS
+        1  Daily Claims     Success
+        2  Monthly Summary  Success
+        3  Rates Report     Failed
+

@@ -1,0 +1,6 @@
+                                      RN_Report_Schedule - scheduler control table                                      
+
+REPORT_ID         REPORT_NAME  DEPENDS_ON  RUN_GROUP  RUN_LAYER  REPORT_STATUS
+        1  Termination Report                      1          1  Pending
+        2  Emulation Report    1                   1          2  Pending
+        3  Claims Report       1|2                 2          1  Pending

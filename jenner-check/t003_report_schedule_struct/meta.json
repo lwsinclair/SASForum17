@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_report_schedule_struct",
+  "source_file": "Report Scheduler/Program 1.sas",
+  "source_blob_sha": "d3d6093d5edeb3032e03949822d0ce98ce6d8121",
+  "source_commit": "30351db78bf890e1565dfc6f096be68e118e8907",
+  "tier": "real_data",
+  "notes": "Adapted from Program 1.sas; creates RN_Report_Schedule control table with ATTRIB structure using WORK library; populates 3 sample reports with dependency chain (Termination -> Emulation -> Claims)"
+}
